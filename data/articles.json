@@ -1,0 +1,44 @@
+[
+    {
+      "title": "Getting Started with Modern Web Development",
+      "slug": "getting-started-modern-web-dev",
+      "date": "2024-11-10",
+      "excerpt": "A step-by-step tutorial on setting up a modern front-end toolchain using React and TypeScript.",
+      "thumbnail": "assets/thumbnails/web-dev.png",
+      "children": []
+    },
+    {
+      "title": "Deep Dive: Few-Shot Image Segmentation",
+      "slug": "deep-dive-few-shot-segmentation",
+      "date": "2025-02-20",
+      "excerpt": "An advanced exploration of few-shot segmentation networks, code samples in PyTorch, and state-of-the-art results.",
+      "thumbnail": "assets/thumbnails/fewshot.png",
+      "children": [
+        {
+          "title": "Background & Survey",
+          "slug": "few-shot-seg-survey",
+          "date": "2025-02-18",
+          "excerpt": "A literature survey of few-shot segmentation methods from 2020 to 2025.",
+          "thumbnail": "assets/thumbnails/fewshot-survey.png",
+          "children": []
+        },
+        {
+          "title": "Code Implementation & Benchmarks",
+          "slug": "few-shot-seg-code-benchmarks",
+          "date": "2025-02-19",
+          "excerpt": "Complete implementation details of a baseline few-shot network, with PyTorch code and benchmark results.",
+          "thumbnail": "assets/thumbnails/fewshot-code.png",
+          "children": []
+        }
+      ]
+    },
+    {
+      "title": "Optimizing Core Web Vitals for Static Sites",
+      "slug": "optimizing-core-web-vitals",
+      "date": "2025-03-01",
+      "excerpt": "Techniques to achieve perfect Lighthouse scores for a static website—critical CSS, image compression, lazy loading, and more.",
+      "thumbnail": "assets/thumbnails/web-vitals.png",
+      "children": []
+    }
+  ]
+  
