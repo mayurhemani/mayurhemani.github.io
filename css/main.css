@@ -1,83 +1,72 @@
+
+:root {
+	--textcolor: #222;
+	--revtext: #ccc;
+	--linkcolor: #333;
+	--linkdecor: #511;
+	--bgcolor: #f2f2f2;
+	--darkbg: #222;
+}
+
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #f2f2f2;
+  font-family: 'Pathway Extreme', sans-serif;
+  background-color: var(--bgcolor);
+  display: grid;
+  grid-template: auto 1fr auto / auto 1fr auto;
+}
+
+h1, h2, h3 {
+	font-family: 'ADLaM Display', sans-serif;
+}
+h1 {
+	font-size: 18pt;
+}
+h2 {
+	font-size: 16pt;
+}
+header {
+	margin-bottom: 10px;
+	color: var(--revtext);
+	background-color: var(--darkbg);
+	padding: 2rem;
+    grid-column: 1 / 4;
+}
+
+a {
+	color: #222;
+}
+
+.left-side {
+    grid-column: 1 / 2;
+}
+
+.left-side a {
+	display: block;
+}
+
+nav a {
+	padding: 5px;
+	font-size: 16pt;
+}
+
+nav a:hover {
+	text-decoration-thickness: 5px;
+}
+
+nav a.active {
+	text-decoration-thickness: 5px;
+	color: blue;
 }
 
 main {
-  width: 1000px;
-  margin-left: auto;
-  margin-right: auto;
+	grid-column: 2 / 3;
 }
 
-header {
-  height: 40px;
-  background: #333;
-  margin-bottom: 10px;
-  color: #ddd;
-  font-size: 18pt;
-  padding-top: 20px;
-  padding-left: 10px;
-}
-
-.container {
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.row {
-  display: block;
-}
-
-.row.sep {
-  margin-bottom: 10px;
-  margin-top: 10px;
-  width: 100%;
-}
-
-.row > .col {
-  display: inline-block;
-  vertical-align: top;
-  max-width: 360px;
-}
-
-.col > img {
-  vertical-align: middle;
-}
-
-.col.sep {
-  width: 2px;
-  height: 200px;
-  vertical-align: middle;
-  display: inline-block;
-  background-color: black;
-  margin-left: 10px;
-  margin-right: 10px;
-}
-
-section {
-  border-radius: 5px;
-  border-width: 2px;
-  border-color: red;
-  padding: 10px;
-  background-color: #eee;
-  margin-left: 2px;
-  margin-bottom: 10px;
-}
-
-section > .header {
-  background-color: #ddd;
-  font-size: 14pt;
-  font-weight: bold;
-  padding: 4px;
-  border-radius: 5px;
-  margin-bottom: 10px;
-  width: 30%;
-}
-
-section .body {
-
+footer {
+	grid-column: 1 / 4;
 }
 
 img {
   border-radius: 10px;
+  border: 3px solid white;
 }

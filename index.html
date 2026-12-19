@@ -1,104 +1,685 @@
-<!DOCTYPE html encoding="UTF-8">
-<html>
-	<head>
-		<title>Mayur Hemani Github</title>
-		<meta name="keywords" content="Mayur Hemani, Website, Visualization, Deep Learning, Bio" />
-		<meta name="description" content="Github Page Mayur Hemani" />
-		<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link href="css/main.css" type="text/css" rel="stylesheet"/>
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	</head>
-	<body>
-		<header>
-			Mayur Hemani's Github Home Page
-		</header>
-		<main>
-			<section>
-				<div class="header">About</div>
-				<div class="row">
-					<div class="col" style="vertical-align: middle;">
-						<img src="images/sketch_out_001.jpg" style="width: 150px;">
-					</div>
-					<div class="col sep"></div>
-					<div class="col">
-						<b>Mayur Hemani</b> <br/>
-						* Love Computer Programming.<br/>
-						* Fascinated by 2D/3D Graphics.<br/>
-						* Interested in Science and Research.<br/>
-						* Work in Computer Vision and Retrieval.<br/> <br/>
-						<i class="fa fa-linkedin-square"></i> &nbsp; <a href="https://www.linkedin.com/in/mayur-hemani-6392b85/">LinkedIn Profile</a> <br/>
-						<i class="fa fa-medium"></i> &nbsp; <a href="https://medium.com/@mayurhemani">Blog</a><br/>
-					</div>
-					<div class="col sep"></div>
-					<div class="col">
-						<b>Currently</b><br/>
-						* Full-time in CV Research+Engineering <br/>
-						* Wrapping my head around deep RL.<br/>
-					</div>
-				</div>
-			</section>
-			<section>
-				<div class="header">
-					Current Projects
-				</div>
-				<div class="row">
-					Soon..
-				</div>
-			</section>
-			<section>
-				<div class="header">
-					Past Projects
-				</div>
-				<div class="row">
-					<div class="col">
-						 <img src="images/op4.jpg" style="width:250px;" />
-					</div>
-					<div class="col sep" style="height: 200px;">
-					</div>
-					<div class="col">
-						<b>Basic Whitted Ray Tracing</b><br>
-						<a href="https://github.com/mayurhemani/newb_ray"><mark>Code</mark></a><br/>
-						<p>
-							Heard a <a href="https://youtu.be/k9Nz2z1jTFQ)">lecture</a> on Whitted ray tracing and decided to code it.
-						</p>
-					</div>
-				</div>
-				<div class="row sep">&nbsp;</div>
-				<div class="row">
-					<div class="col">
-						<b>Fractals with TinyBGI</b><br/>
-						<a href="https://github.com/mayurhemani/newb_ray"><mark>Code</mark></a><br/>
-						<p>
-							BGI was what got me into C++ programming some 20 years back. A few years ago, while still on Win32, I found this little library called <a href="">OpenBGI</a> and indulged(yes)  in some code. Much later, those programs are now replicated using OpenCV culminating in this subset of BGI that i found myself using all the time.
-						</p>
-					</div>
-					<div class="col sep" style="height: 200px;"></div>
-					<div class="col">
-						 <img src="images/frac1.png" style="width:250px;" />
-					</div>
-				</div>
-				
-				<div class="row sep">&nbsp;</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mayur Hemani — Machine Learning Research Scientist</title>
+  <meta
+    name="description"
+    content="Mayur Hemani is a Senior Machine Learning Research Scientist at Adobe working in computer vision, computer graphics, vision-language models, and visual editing."
+  />
 
-				<div class="row">
-					<div class="col" id="eleCVContainer">
-						<canvas data-processing-sources="res/b1.js" style="border-radius: 15px;"></canvas>
-					</div>
-					<div class="col sep"></div>
-					<div class="col">
-						<b>Leadership Evolution</b><br/>
-						<p>A speculative animation of how contact-based leadership may evolve a following over time.
-							Leader is green. Followers are yellow. Contact of a leader with a red entity causes it to convert 
-							to a follower with 70% prob.
-						</p>
-					</div>
-				</div>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top">Mayur Hemani</a>
+      <div class="nav-group">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#patents">Patents</a>
+          <a href="#experience">Experience</a>
+        </nav>
+        <button
+          id="theme-toggle"
+          class="theme-toggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-			</section>
+  <main id="top" class="container">
+    <!-- Hero / Bio -->
+    <section class="hero" aria-label="Profile">
+      <div class="hero-top">
+        <div class="hero-identity">
+          <h1 class="hero-name">Mayur Hemani</h1>
+          <p class="hero-role">
+            Senior Machine Learning Research Scientist &middot; Computer Vision &amp; Graphics<br />
+            Adobe, Noida, India
+          </p>
+          <p class="hero-bio">
+            I work at the intersection of computer vision, visual intelligence, and production
+            software systems at Adobe, with over two decades of engineering and research experience.
+            My current focus explores multimodal decision models and vector graphics, building on
+            prior work in vision-language fairness, few-shot segmentation, and human-centric editing.
+          </p>
+          <div class="hero-links">
+            <a
+              class="hero-link"
+              href="https://scholar.google.com/citations?user=cOvjHL0AAAAJ&hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Scholar
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg>
+            </a>
+            <a
+              class="hero-link"
+              href="https://www.semanticscholar.org/author/Mayur-Hemani/1413639237"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Semantic Scholar
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg>
+            </a>
+            <a
+              class="hero-link"
+              href="https://www.linkedin.com/in/mayur-hemani-6392b85/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M7 7h10v10" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <img
+          class="hero-photo"
+          src="images/me.jpg"
+          alt="Portrait of Mayur Hemani"
+          width="96"
+          height="96"
+        />
+      </div>
 
-		</main>	
-		<script type="text/javascript" src="js/main.js"></script>
-		<script type='text/javascript' src="js/processing.min.js"></script>
-	</body>
+      <div class="metrics-strip" aria-label="Research metrics from Google Scholar">
+        <div>
+          <span class="metric-value">875+</span>
+          <span class="metric-label">Citations (Scholar)</span>
+        </div>
+        <div>
+          <span class="metric-value">15</span>
+          <span class="metric-label">h-index</span>
+        </div>
+        <div>
+          <span class="metric-value">23</span>
+          <span class="metric-label">i10-index</span>
+        </div>
+        <div>
+          <span class="metric-value">16+</span>
+          <span class="metric-label">Granted US Patents</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Focus -->
+    <section id="research" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Research Focus</h2>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-item">
+          <h3>Multimodal Decision Models</h3>
+          <p>
+            Exploring models that reason over visual and structured inputs to make grounded,
+            reliable, and interpretable decisions in creative and interactive workflows.
+          </p>
+        </article>
+        <article class="focus-item">
+          <h3>Vector Graphics</h3>
+          <p>
+            Investigating structured, resolution-independent representations for generating,
+            editing, and understanding scalable vector artwork and graphic compositions.
+          </p>
+        </article>
+        <article class="focus-item">
+          <h3>Vision-Language Models &amp; Design</h3>
+          <p>
+            Debiasing multimodal representations with residual adaptations and building human
+            preference reward models for graphic layout generation.
+          </p>
+        </article>
+        <article class="focus-item">
+          <h3>Segmentation &amp; Human Editing</h3>
+          <p>
+            Few-shot segmentation, flow-guided video object discovery, multi-view fusion, and
+            visibility-guided reposing for consistent image synthesis.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selected Publications -->
+    <section id="publications" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Selected Publications</h2>
+        <span id="pub-count" class="section-note">13 shown</span>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter publications by topic">
+        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" type="button" data-filter="vlm" aria-pressed="false">VLMs &amp; Design</button>
+        <button class="filter-btn" type="button" data-filter="seg" aria-pressed="false">Segmentation</button>
+        <button class="filter-btn" type="button" data-filter="editing" aria-pressed="false">Try-On &amp; Editing</button>
+      </div>
+
+      <ol class="pub-list">
+        <li class="pub-item" data-category="vlm">
+          <div class="pub-meta">
+            <span class="pub-venue">arXiv</span>
+            <span class="pub-year">2026</span>
+          </div>
+          <h3 class="pub-title">
+            DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation
+          </h3>
+          <p class="pub-authors">
+            V. Gopal, R. Jain, A. Mathur, N. SR, S. Patnaik, S. Yarram, <strong>M. Hemani</strong>, et al.
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2602.23438" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-designsense">BibTeX</button>
+          </div>
+          <div id="bib-designsense" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@article{gopal2026designsense,
+  title={DesignSense: A Human Preference Dataset and Reward Modeling Framework for Graphic Layout Generation},
+  author={Gopal, Varun and Jain, Rishabh and Mathur, Aradhya and SR, Nikitha and Patnaik, Sohan and Yarram, Sudhir and Hemani, Mayur and others},
+  journal={arXiv preprint arXiv:2602.23438},
+  year={2026}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="editing">
+          <div class="pub-meta">
+            <span class="pub-venue">arXiv</span>
+            <span class="pub-year">2025</span>
+          </div>
+          <h3 class="pub-title">
+            EOPose: Exemplar-based Object Reposing using Generalized Pose Correspondences
+          </h3>
+          <p class="pub-authors">
+            S. Mehrotra, R. Jain, <strong>M. Hemani</strong>, B. Krishnamurthy, M. Sarkar
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2505.03394" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-eopose">BibTeX</button>
+          </div>
+          <div id="bib-eopose" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@article{mehrotra2025eopose,
+  title={EOPose: Exemplar-based object reposing using Generalized Pose Correspondences},
+  author={Mehrotra, Sarthak and Jain, Rishabh and Hemani, Mayur and Krishnamurthy, Balaji and Sarkar, Mausoom},
+  journal={arXiv preprint arXiv:2505.03394},
+  year={2025}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="editing">
+          <div class="pub-meta">
+            <span class="pub-venue">ICCV</span>
+            <span class="pub-year">2023</span>
+          </div>
+          <h3 class="pub-title">
+            UMFuse: Unified Multi View Fusion for Human Editing Applications
+          </h3>
+          <p class="pub-authors">
+            R. Jain, <strong>M. Hemani</strong>, D. Ceylan, K. K. Singh, J. Lu, M. Sarkar, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2211.10157" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-umfuse">BibTeX</button>
+          </div>
+          <div id="bib-umfuse" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{jain2023umfuse,
+  title={UMFuse: Unified Multi View Fusion for Human Editing Applications},
+  author={Jain, Rishabh and Hemani, Mayur and Ceylan, Duygu and Singh, Krishna Kumar and Lu, Jingwan and Sarkar, Mausoom and Krishnamurthy, Balaji},
+  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages={7148--7157},
+  year={2023}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="editing">
+          <div class="pub-meta">
+            <span class="pub-venue">CVPR</span>
+            <span class="pub-year">2023</span>
+          </div>
+          <h3 class="pub-title">
+            VGFlow: Visibility guided Flow Network for Human Reposing
+          </h3>
+          <p class="pub-authors">
+            R. Jain, K. K. Singh, <strong>M. Hemani</strong>, J. Lu, M. Sarkar, D. Ceylan, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2211.08540" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-vgflow">BibTeX</button>
+          </div>
+          <div id="bib-vgflow" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{jain2023vgflow,
+  title={VGFlow: Visibility guided Flow Network for Human Reposing},
+  author={Jain, Rishabh and Singh, Krishna Kumar and Hemani, Mayur and Lu, Jingwan and Sarkar, Mausoom and Ceylan, Duygu and Krishnamurthy, Balaji},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year={2023}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="vlm">
+          <div class="pub-meta">
+            <span class="pub-venue">CVPR</span>
+            <span class="pub-year">2023</span>
+          </div>
+          <h3 class="pub-title">
+            DeAR: Debiasing Vision-Language Models with Additive Residuals
+          </h3>
+          <p class="pub-authors">
+            A. Seth, <strong>M. Hemani</strong>, C. Agarwal
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2303.10431" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Seth_DeAR_Debiasing_Vision-Language_Models_With_Additive_Residuals_CVPR_2023_paper.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-dear">BibTeX</button>
+          </div>
+          <div id="bib-dear" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{seth2023dear,
+  title={DeAR: Debiasing Vision-Language Models with Additive Residuals},
+  author={Seth, Ashish and Hemani, Mayur and Agarwal, Chirag},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={6820--6829},
+  year={2023}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="seg">
+          <div class="pub-meta">
+            <span class="pub-venue">CVPR</span>
+            <span class="pub-year">2023</span>
+          </div>
+          <h3 class="pub-title">
+            Parameter Efficient Local Implicit Image Function Network for Face Segmentation
+          </h3>
+          <p class="pub-authors">
+            M. Sarkar, Nikitha S. R., <strong>M. Hemani</strong>, R. Jain, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2303.15122" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <a href="https://cvpr.thecvf.com/virtual/2023/poster/21622" target="_blank" rel="noopener noreferrer">CVPR</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-liif">BibTeX</button>
+          </div>
+          <div id="bib-liif" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{sarkar2023parameter,
+  title={Parameter Efficient Local Implicit Image Function Network for Face Segmentation},
+  author={Sarkar, Mausoom and S. R., Nikitha and Hemani, Mayur and Jain, Rishabh and Krishnamurthy, Balaji},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year={2023}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="seg">
+          <div class="pub-meta">
+            <span class="pub-venue">CVPRW</span>
+            <span class="pub-year">2023</span>
+          </div>
+          <h3 class="pub-title">
+            FODVid: Flow-guided Object Discovery in Videos
+          </h3>
+          <p class="pub-authors">
+            S. Singh, S. Deshmukh, M. Sarkar, R. Jain, <strong>M. Hemani</strong>, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2307.04392" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-fodvid">BibTeX</button>
+          </div>
+          <div id="bib-fodvid" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{singh2023fodvid,
+  title={FODVid: Flow-guided Object Discovery in Videos},
+  author={Singh, Silky and Deshmukh, Shripad and Sarkar, Mausoom and Jain, Rishabh and Hemani, Mayur and Krishnamurthy, Balaji},
+  booktitle={CVPR Workshop on Learning with Limited Labelled Data for Image and Video Understanding (L3D-IVU)},
+  year={2023}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="seg">
+          <div class="pub-meta">
+            <span class="pub-venue">NeurIPS</span>
+            <span class="pub-year">2021</span>
+          </div>
+          <h3 class="pub-title">
+            What Ails One-Shot Image Segmentation: A Data Perspective
+          </h3>
+          <p class="pub-authors">
+            <strong>M. Hemani</strong>, A. Patel, T. Shimpi, A. Ramesh, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://neurips.cc/virtual/2021/29861" target="_blank" rel="noopener noreferrer">NeurIPS</a>
+            <a href="https://github.com/fewshotseg/toss" target="_blank" rel="noopener noreferrer">Dataset</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-toss">BibTeX</button>
+          </div>
+          <div id="bib-toss" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{hemani2021what,
+  title={What Ails One-Shot Image Segmentation: A Data Perspective},
+  author={Hemani, Mayur and Patel, Abhinav and Shimpi, Tejas and Ramesh, Anirudha and Krishnamurthy, Balaji},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks Track},
+  year={2021}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="editing">
+          <div class="pub-meta">
+            <span class="pub-venue">ICCV</span>
+            <span class="pub-year">2021</span>
+          </div>
+          <h3 class="pub-title">
+            ZFlow: Gated Appearance Flow-based Virtual Try-on with 3D Priors
+          </h3>
+          <p class="pub-authors">
+            A. Chopra, R. Jain, <strong>M. Hemani</strong>, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2109.07001" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-zflow">BibTeX</button>
+          </div>
+          <div id="bib-zflow" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{chopra2021zflow,
+  title={ZFlow: Gated Appearance Flow-based Virtual Try-on with 3D Priors},
+  author={Chopra, Ayush and Jain, Rishabh and Hemani, Mayur and Krishnamurthy, Balaji},
+  booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages={5413--5422},
+  year={2021}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="seg">
+          <div class="pub-meta">
+            <span class="pub-venue">IJCAI</span>
+            <span class="pub-year">2020</span>
+          </div>
+          <h3 class="pub-title">
+            SimPropNet: Improved Similarity Propagation for Few-shot Image Segmentation
+          </h3>
+          <p class="pub-authors">
+            S. Gairola, <strong>M. Hemani</strong>, A. Chopra, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://ijcai.org/authors/mayur-hemani/" target="_blank" rel="noopener noreferrer">IJCAI</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-simpropnet">BibTeX</button>
+          </div>
+          <div id="bib-simpropnet" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{gairola2020simpropnet,
+  title={SimPropNet: Improved Similarity Propagation for Few-shot Image Segmentation},
+  author={Gairola, Siddhartha and Hemani, Mayur and Chopra, Ayush and Krishnamurthy, Balaji},
+  booktitle={Proceedings of the International Joint Conference on Artificial Intelligence (IJCAI)},
+  year={2020}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="editing">
+          <div class="pub-meta">
+            <span class="pub-venue">WACV</span>
+            <span class="pub-year">2020</span>
+          </div>
+          <h3 class="pub-title">
+            SieveNet: A Unified Framework for Robust Image-Based Virtual Try-On
+          </h3>
+          <p class="pub-authors">
+            S. Jandial, A. Chopra, K. Ayush, <strong>M. Hemani</strong>, B. Krishnamurthy, A. Halwai
+          </p>
+          <div class="pub-actions">
+            <a href="https://arxiv.org/abs/2001.06265" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-sievenet">BibTeX</button>
+          </div>
+          <div id="bib-sievenet" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{jandial2020sievenet,
+  title={SieveNet: A Unified Framework for Robust Image-Based Virtual Try-On},
+  author={Jandial, Surgan and Chopra, Ayush and Ayush, Kumar and Hemani, Mayur and Krishnamurthy, Balaji and Halwai, Abhijeet},
+  booktitle={Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year={2020}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="editing">
+          <div class="pub-meta">
+            <span class="pub-venue">ICCVW</span>
+            <span class="pub-year">2019</span>
+          </div>
+          <h3 class="pub-title">
+            Robust Cloth Warping via Multi-Scale Patch Adversarial Loss for Virtual Try-On Framework
+          </h3>
+          <p class="pub-authors">
+            K. Ayush, S. Jandial, A. Chopra, <strong>M. Hemani</strong>, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://scholar.google.com/citations?user=cOvjHL0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-clothwarp">BibTeX</button>
+          </div>
+          <div id="bib-clothwarp" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@inproceedings{ayush2019robust,
+  title={Robust Cloth Warping via Multi-Scale Patch Adversarial Loss for Virtual Try-On Framework},
+  author={Ayush, Kumar and Jandial, Surgan and Chopra, Ayush and Hemani, Mayur and Krishnamurthy, Balaji},
+  booktitle={IEEE/CVF International Conference on Computer Vision Workshop (ICCVW)},
+  year={2019}
+}</pre>
+          </div>
+        </li>
+
+        <li class="pub-item" data-category="editing">
+          <div class="pub-meta">
+            <span class="pub-venue">CSRN</span>
+          </div>
+          <h3 class="pub-title">
+            Stylized Sketch Generation using Convolutional Networks
+          </h3>
+          <p class="pub-authors">
+            <strong>M. Hemani</strong>, A. Sinha, B. Krishnamurthy
+          </p>
+          <div class="pub-actions">
+            <a href="https://www.semanticscholar.org/author/Mayur-Hemani/1413639237" target="_blank" rel="noopener noreferrer">Semantic Scholar</a>
+            <button class="bibtex-toggle" type="button" aria-expanded="false" aria-controls="bib-sketch">BibTeX</button>
+          </div>
+          <div id="bib-sketch" class="bibtex-box">
+            <button class="copy-bib-btn" type="button">Copy</button>
+            <pre>@article{hemani_stylized_sketch,
+  title={Stylized Sketch Generation using Convolutional Networks},
+  author={Hemani, Mayur and Sinha, Abhishek and Krishnamurthy, Balaji},
+  journal={Computer Science Research Notes}
+}</pre>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Patents -->
+    <section id="patents" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Patents &amp; Applications</h2>
+        <span class="section-note">16 granted &middot; 5 published apps</span>
+      </div>
+
+      <ul class="patent-list">
+        <li class="patent-item">
+          <span class="patent-id">US 11,861,772</span>
+          <span class="patent-title">Generating images for virtual try-on and pose transfer <span class="patent-year">2024</span></span>
+        </li>
+        <li class="patent-item">
+          <span class="patent-id">US 11,367,271</span>
+          <span class="patent-title">Similarity propagation for one-shot and few-shot image segmentation <span class="patent-year">2022</span></span>
+        </li>
+        <li class="patent-item">
+          <span class="patent-id">US 11,301,506</span>
+          <span class="patent-title">Automated digital asset tagging using multiple vocabulary sets <span class="patent-year">2022</span></span>
+        </li>
+        <li class="patent-item">
+          <span class="patent-id">US 11,080,817</span>
+          <span class="patent-title">Cloth warping using multi-scale patch adversarial loss <span class="patent-year">2021</span></span>
+        </li>
+        <li class="patent-item">
+          <span class="patent-id">US 11,030,782</span>
+          <span class="patent-title">Accurately generating virtual try-on images utilizing a unified neural network framework <span class="patent-year">2021</span></span>
+        </li>
+        <li class="patent-item">
+          <span class="patent-id">US 9,400,910</span>
+          <span class="patent-title">Method and apparatus for storing and retrieving data embedded into the surface of a 3D printed object <span class="patent-year">2016</span></span>
+        </li>
+
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 10,347,052</span>
+          <span class="patent-title">Color-based geometric feature enhancement for 3D models <span class="patent-year">2019</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 10,022,914</span>
+          <span class="patent-title">Method and apparatus for automatically adding utility holes to printable 3-dimensional models <span class="patent-year">2018</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 10,019,848</span>
+          <span class="patent-title">Edge preserving color smoothing of 3D models <span class="patent-year">2018</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 9,978,173</span>
+          <span class="patent-title">Generating views of three-dimensional models illustrating defects <span class="patent-year">2018</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 9,916,684</span>
+          <span class="patent-title">Generating portable three-dimensional print-preview renderings of three-dimensional models <span class="patent-year">2018</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 9,818,232</span>
+          <span class="patent-title">Color-based depth smoothing of scanned 3D model to enhance geometry in 3D printing <span class="patent-year">2017</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 9,817,388</span>
+          <span class="patent-title">Method and apparatus for preserving structural integrity of 3-dimensional models when printing at varying scales <span class="patent-year">2017</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 9,740,974</span>
+          <span class="patent-title">Retrieving data embedded into the surface of a 3D printed object <span class="patent-year">2017</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 9,658,997</span>
+          <span class="patent-title">Portable page template <span class="patent-year">2017</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">US 8,804,139</span>
+          <span class="patent-title">Method and system for repurposing a presentation document to save paper and ink <span class="patent-year">2014</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">App. 18/341,982</span>
+          <span class="patent-title">Mix and match human image generation <span class="patent-year">2025</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">App. 18/215,484</span>
+          <span class="patent-title">Digital image reposing based on multiple input views <span class="patent-year">2025</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">App. 18/232,131</span>
+          <span class="patent-title">Video object segmentation using estimated motion information and image features <span class="patent-year">2025</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">App. 18/316,617</span>
+          <span class="patent-title">Utilizing implicit neural representations to parse visual components of subjects depicted within visual content <span class="patent-year">2024</span></span>
+        </li>
+        <li class="patent-item extra-patent hidden">
+          <span class="patent-id">App. 18/213,118</span>
+          <span class="patent-title">Digital image reposing techniques <span class="patent-year">2024</span></span>
+        </li>
+      </ul>
+
+      <button id="toggle-patents" class="expand-btn" type="button" aria-expanded="false">
+        Show all 16 patents &amp; 5 applications
+      </button>
+    </section>
+
+    <!-- Experience & Technical Foundations -->
+    <section id="experience" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <ul class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-period">Aug 2026 &ndash; Present</span>
+          <div>
+            <h3 class="timeline-role">Senior Machine Learning Research Scientist</h3>
+            <p class="timeline-org">Adobe Systems &middot; Adobe Illustrator</p>
+            <p class="timeline-desc">
+              Working on multimodal decision models, AI agents for graphics, and Adobe Firefly Design.
+            </p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-period">2018 &ndash; Jul 2026</span>
+          <div>
+            <h3 class="timeline-role">Senior Machine Learning Research Scientist</h3>
+            <p class="timeline-org">Adobe Systems &middot; Visual Intelligence &amp; Perception (MDSR)</p>
+            <p class="timeline-desc">
+              Research and applied deployment across few-shot segmentation, vision-language
+              modeling, human-centric editing, and reward modeling for graphic layouts.
+              Contributions power capabilities in Adobe GenStudio and Adobe Experience Manager.
+            </p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-period">2006 &ndash; 2017</span>
+          <div>
+            <h3 class="timeline-role">Computer Scientist</h3>
+            <p class="timeline-org">Adobe Systems &middot; Desktop, Embedded &amp; Web Services</p>
+            <p class="timeline-desc">
+              Built production C++, JavaScript, and Python systems across stock media,
+              print and scan workflows, 3D model geometry pipelines, and digital experience
+              products.
+            </p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="skills-row">
+        <span class="skills-label">Core Stack</span>
+        <div class="skills-values">
+          Python &middot; PyTorch &middot; OpenCV &middot; JavaScript &middot; TypeScript &middot; Node.js &middot; C++
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Mayur Hemani &middot; Noida, India</span>
+      <div class="footer-links">
+        <a href="https://scholar.google.com/citations?user=cOvjHL0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
+        <a href="https://www.semanticscholar.org/author/Mayur-Hemani/1413639237" target="_blank" rel="noopener noreferrer">Semantic Scholar</a>
+        <a href="https://www.linkedin.com/in/mayur-hemani-6392b85/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
 </html>

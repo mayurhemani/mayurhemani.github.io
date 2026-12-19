@@ -1,0 +1,17 @@
+Home:
+    - About|Section|about.md
+    - News|Section|news.md
+Research:
+    - Areas|Section|research.md
+    - Publications|Section|papers.md
+Blog:
+    Entries:
+    - .
+Links:
+    - Readings - Computer Vision|readings/vision.md
+    - Readings - Deep Learning|readings/dl.md
+    - Readings - Software|readings/software.md
+Paper Reviews:
+    Reviews:
+    - .
+
